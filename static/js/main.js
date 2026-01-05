@@ -1,0 +1,1 @@
+console.log('Khao Soi Barber Shop JavaScript loaded');
