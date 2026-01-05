@@ -116,9 +116,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Email**: info@khaosoibarber.com
-- **Phone**: +66 123 456 789
-- **Address**: 123 Khao Soi Street, Bangkok, Thailand
+- **Email**: bum6234656@gmail.com
+- **Phone**: #
+- **Address**: #
 
 ## 🙏 Acknowledgments
 
